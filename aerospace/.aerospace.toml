@@ -144,6 +144,9 @@ on-mode-changed = []
     alt-minus = 'resize smart -50'
     alt-equal = 'resize smart +50'
 
+    # See: https://nikitabobko.github.io/AeroSpace/commands#fullscreen
+    alt-f = 'fullscreen'
+
     # Workspace shortcuts
     alt-1 = 'workspace browser'
     alt-2 = 'workspace agent'

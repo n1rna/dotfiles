@@ -1,0 +1,5 @@
+.zshrc.local
+*.bak.*
+.zcompdump*
+.zsh_history
+.zsh_sessions/

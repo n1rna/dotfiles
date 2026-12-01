@@ -1,6 +1,6 @@
 # dotfiles
 
-My macOS setup: **AeroSpace** (tiling window manager), **Alacritty** (terminal) and **Zellij** (multiplexer), all in Gruvbox Dark with JetBrainsMono Nerd Font.
+My macOS setup: **AeroSpace** (tiling window manager), **Alacritty** (terminal) and **Zellij** (multiplexer) and **zsh** (Oh My Zsh), all in Gruvbox Dark with JetBrainsMono Nerd Font.
 
 ## Install
 
@@ -30,6 +30,11 @@ Each top-level directory is a package whose contents mirror `$HOME`, so it also 
 | `aerospace` | `~/.aerospace.toml`                  |
 | `alacritty` | `~/.config/alacritty/alacritty.toml` |
 | `zellij`    | `~/.config/zellij/config.kdl`        |
+| `zsh`       | `~/.zshrc`, `~/.zprofile`, `~/.zshenv` |
+
+The installer also clones Oh My Zsh if it's missing. Toolchain setup in `.zshrc` (bun, nvm, Java, Android SDK, cargo, OrbStack…) only runs when that tool is installed, so the same file works on every machine.
+
+Put secrets and machine-specific settings in `~/.zshrc.local`. It's sourced at the end of `.zshrc` and never committed.
 
 Alacritty launches straight into a Zellij session (`zellij attach -c default`), so Zellij has to be installed.
 

@@ -25,6 +25,11 @@ if [ -z "${NO_BREW:-}" ] && [ $# -eq 0 ]; then
   fi
 fi
 
+if [[ " ${packages[*]} " == *" zsh "* ]] && [ ! -d "$HOME/.oh-my-zsh" ]; then
+  echo "installing Oh My Zsh"
+  git clone --depth 1 https://github.com/ohmyzsh/ohmyzsh.git "$HOME/.oh-my-zsh"
+fi
+
 link() {
   local src="$1" dst="$2"
   if [ -L "$dst" ] && [ "$(readlink "$dst")" = "$src" ]; then

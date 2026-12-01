@@ -42,7 +42,7 @@ on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
 automatically-unhide-macos-hidden-apps = false
 
 # Keep only the named workspaces you actively use.
-persistent-workspaces = ['browser', 'agent', 'code', 'comms', 'pass', 'notes', 'slack']
+persistent-workspaces = ['agent', 'browser', 'code', 'notes', 'pass', 'slack']
 
 # A callback that runs every time binding mode changes
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -69,10 +69,6 @@ on-mode-changed = []
 [[on-window-detected]]
     if.app-id = 'dev.zed.Zed'
     run = 'move-node-to-workspace code'
-
-[[on-window-detected]]
-    if.app-id = 'com.tdesktop.Telegram'
-    run = 'move-node-to-workspace comms'
 
 [[on-window-detected]]
     if.app-id = 'org.keepassxc.keepassxc'
@@ -176,20 +172,18 @@ on-mode-changed = []
     alt-f = 'fullscreen'
 
     # Workspace shortcuts
-    alt-1 = 'workspace browser'
-    alt-2 = 'workspace agent'
+    alt-1 = 'workspace agent'
+    alt-2 = 'workspace browser'
     alt-3 = 'workspace code'
-    alt-4 = 'workspace comms'
     alt-5 = 'workspace pass'
     alt-p = 'workspace pass'
     alt-n = 'workspace notes'
     alt-m = 'workspace slack'
 
     # Move current window to a workspace
-    alt-shift-1 = 'move-node-to-workspace browser'
-    alt-shift-2 = 'move-node-to-workspace agent'
+    alt-shift-1 = 'move-node-to-workspace agent'
+    alt-shift-2 = 'move-node-to-workspace browser'
     alt-shift-3 = 'move-node-to-workspace code'
-    alt-shift-4 = 'move-node-to-workspace comms'
     alt-shift-5 = 'move-node-to-workspace pass'
     alt-shift-p = 'move-node-to-workspace pass'
     alt-shift-n = 'move-node-to-workspace notes'

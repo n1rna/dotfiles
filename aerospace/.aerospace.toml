@@ -42,7 +42,7 @@ on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
 automatically-unhide-macos-hidden-apps = false
 
 # Keep only the named workspaces you actively use.
-persistent-workspaces = ['browser', 'agent', 'code', 'comms', 'pass']
+persistent-workspaces = ['browser', 'agent', 'code', 'comms', 'pass', 'notes']
 
 # A callback that runs every time binding mode changes
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -59,6 +59,14 @@ on-mode-changed = []
     run = 'move-node-to-workspace agent'
 
 [[on-window-detected]]
+    if.app-id = 'dev.herdr.app'
+    run = 'move-node-to-workspace agent'
+
+[[on-window-detected]]
+    if.app-id = 'com.anthropic.claudefordesktop'
+    run = 'move-node-to-workspace agent'
+
+[[on-window-detected]]
     if.app-id = 'dev.zed.Zed'
     run = 'move-node-to-workspace code'
 
@@ -69,6 +77,18 @@ on-mode-changed = []
 [[on-window-detected]]
     if.app-id = 'org.keepassxc.keepassxc'
     run = 'move-node-to-workspace pass'
+
+[[on-window-detected]]
+    if.app-id = 'notion.id'
+    run = 'move-node-to-workspace notes'
+
+[[on-window-detected]]
+    if.app-id = 'com.cron.electron' # Notion Calendar
+    run = 'move-node-to-workspace notes'
+
+[[on-window-detected]]
+    if.app-id = 'com.granola.app'
+    run = 'move-node-to-workspace notes'
 
 # Possible values: (qwerty|dvorak|colemak)
 # See https://nikitabobko.github.io/AeroSpace/guide#key-mapping
@@ -153,6 +173,7 @@ on-mode-changed = []
     alt-3 = 'workspace code'
     alt-4 = 'workspace comms'
     alt-5 = 'workspace pass'
+    alt-6 = 'workspace notes'
 
     # Move current window to a workspace
     alt-shift-1 = 'move-node-to-workspace browser'
@@ -160,6 +181,7 @@ on-mode-changed = []
     alt-shift-3 = 'move-node-to-workspace code'
     alt-shift-4 = 'move-node-to-workspace comms'
     alt-shift-5 = 'move-node-to-workspace pass'
+    alt-shift-6 = 'move-node-to-workspace notes'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
     alt-tab = 'workspace-back-and-forth'

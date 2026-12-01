@@ -14,6 +14,8 @@ This installs the apps and font from the `Brewfile`, then symlinks every config 
 
 After the first install, open AeroSpace and grant it Accessibility permission.
 
+Alacritty isn't in the `Brewfile`: Homebrew disabled its cask because the app fails Apple's Gatekeeper check. Download it from the [Alacritty releases page](https://github.com/alacritty/alacritty/releases), open it once, then click **Open Anyway** in System Settings → Privacy & Security.
+
 Other options:
 
 ```bash
